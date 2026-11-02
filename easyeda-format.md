@@ -31,7 +31,7 @@ Project formats:
 ### Documentation
 
 - Latest file format specification: [easyeda-format-skill](https://github.com/easyeda/easyeda-format-skill)
-- eprj3 folder-based project format: [easyeda-eprj3-skill](https://github.com/easyeda/easyeda-eprj3-skill)
+- eprj3 folder-based project format: [easyeda-eprj3-format](https://github.com/easyeda/easyeda-eprj3-format)
 
 ---
 
@@ -62,5 +62,5 @@ Project formats:
 ### 相关文档
 
 - 最新文件格式说明：[easyeda-format-skill](https://github.com/easyeda/easyeda-format-skill)
-- eprj3 文件夹工程格式：[easyeda-eprj3-skill](https://github.com/easyeda/easyeda-eprj3-skill)
+- eprj3 文件夹工程格式：[easyeda-eprj3-format](https://github.com/easyeda/easyeda-eprj3-format)
 
