@@ -79,7 +79,7 @@ The CLI can run as an MCP server so that an AI coding assistant can use it direc
 ### 能力
 
 - 打开、新建工程，并在多个编辑器窗口（会话）之间进行管理；
-- 在编辑器内执行 JavaScript 代码，从而调用任意[扩展 API](https://prodocs.lceda.cn/api/reference/pro-api.html)；
+- 在编辑器内执行 JavaScript 代码，从而调用任意[扩展 API](https://prodocs.lceda.cn/cn/api/reference/pro-api.html)；
 - 查询扩展 API 参考文档与[设计文件格式规范](./easyeda-format.md)；
 - 以统一的 JSON 格式返回执行结果，便于脚本解析；
 - 以 [MCP](https://modelcontextprotocol.io/) 服务器模式运行，直接作为 AI 编程助手的工具。
